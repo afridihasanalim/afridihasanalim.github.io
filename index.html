@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The personal website of Afridi Hasan Alim — business professional, technology enthusiast and lifelong learner based in Moscow, Russia.">
+  <meta name="theme-color" content="#0b1730">
+  <meta property="og:title" content="Afridi Hasan Alim | Personal Website">
+  <meta property="og:description" content="Building Connections, Inspiring People & Creating Opportunities.">
+  <meta property="og:type" content="website">
+  <title>Afridi Hasan Alim | Personal Website</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#0b1730;--navy2:#122544;--gold:#d9b56d;--ink:#172033;--muted:#667085;--paper:#f7f8fb;--white:#fff;--line:#e8ebf1}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"DM Sans",sans-serif;color:var(--ink);background:var(--paper);line-height:1.7}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(11,23,48,.96);backdrop-filter:blur(12px);color:white;border-bottom:1px solid rgba(255,255,255,.08)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:700;letter-spacing:.04em}.brand span{color:var(--gold)}
+    nav{display:flex;gap:23px;font-size:.88rem;color:#dbe3ef}nav a:hover{color:var(--gold)}.menu{display:none;background:none;border:1px solid #ffffff55;color:white;padding:7px 11px;border-radius:8px}
+    .hero{background:radial-gradient(circle at 75% 25%,#233c60 0,transparent 32%),linear-gradient(125deg,var(--navy),#10213e 70%,#1b2d48);color:white;padding:86px 0 92px;overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:64px}.eyebrow{color:var(--gold);font-size:.78rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase}
+    h1,h2,h3{line-height:1.18}h1{font:700 clamp(2.6rem,6vw,4.8rem)/1.08 "Playfair Display",serif;margin:18px 0}.hero h1 span{color:var(--gold)}
+    .hero p{max-width:650px;color:#d3dceb;font-size:1.08rem}.tagline{font-size:1.2rem!important;color:white!important;font-weight:600}
+    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border-radius:8px;font-weight:700;font-size:.92rem;transition:.2s}
+    .btn-gold{background:var(--gold);color:var(--navy)}.btn-outline{border:1px solid #ffffff70;color:white}.btn:hover{transform:translateY(-2px)}
+    .portrait-shell{position:relative;max-width:390px;margin:auto}.portrait-shell:before{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid var(--gold);border-radius:18px}
+    .portrait{position:relative;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 25%;border-radius:16px;box-shadow:0 24px 70px #0006}
+    section{padding:82px 0}.section-head{max-width:680px;margin-bottom:35px}.kicker{color:#a47a32;text-transform:uppercase;letter-spacing:.17em;font-size:.75rem;font-weight:700}
+    h2{font:700 clamp(2rem,4vw,3rem) "Playfair Display",serif;margin:9px 0 14px;color:var(--navy)}.lead{color:var(--muted);font-size:1.03rem}
+    .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:start}.quote{padding:28px;border-left:3px solid var(--gold);background:white;border-radius:0 12px 12px 0;box-shadow:0 8px 30px #17203308;font:600 1.15rem/1.65 "Playfair Display",serif;color:var(--navy)}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid var(--line);border-radius:14px;padding:24px;box-shadow:0 8px 28px #17203306}.card h3{color:var(--navy);margin:8px 0}.icon{font-size:1.5rem;color:#a47a32}.card p{color:var(--muted);margin-bottom:0;font-size:.95rem}
+    .dark-section{background:var(--navy);color:white}.dark-section h2{color:white}.dark-section .lead{color:#c2ccda}
+    .journey{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.journey .card{background:#ffffff0a;border-color:#ffffff20}.journey .card h3{color:white}.journey .card p{color:#c2ccda}
+    .skills{display:flex;flex-wrap:wrap;gap:10px}.pill{padding:9px 14px;border:1px solid #e1e5ec;background:white;border-radius:99px;color:#344054;font-size:.9rem}
+    .languages{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.language{background:white;border:1px solid var(--line);padding:17px 10px;text-align:center;border-radius:12px;font-weight:600;color:var(--navy)}
+    .ask{background:linear-gradient(120deg,#10213e,#172f50);color:white;border-radius:18px;padding:42px;display:flex;justify-content:space-between;align-items:center;gap:25px}.ask h2{color:white;margin-top:0}.ask p{color:#d1dbea;max-width:680px;margin-bottom:0}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.contact-link{background:white;border:1px solid var(--line);border-radius:12px;padding:18px 20px;display:flex;justify-content:space-between;gap:12px;align-items:center}.contact-link strong{color:var(--navy)}.contact-link span{color:var(--muted);font-size:.9rem;overflow-wrap:anywhere}
+    footer{background:#071124;color:#aeb9c9;padding:26px 0;font-size:.86rem}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    @media(max-width:800px){.hero-grid,.about-grid{grid-template-columns:1fr}.hero-grid{gap:45px}.portrait-shell{max-width:320px}.cards{grid-template-columns:1fr 1fr}.languages{grid-template-columns:repeat(3,1fr)}nav{display:none;position:absolute;top:76px;left:0;right:0;padding:20px;background:var(--navy);flex-direction:column}.nav.open nav{display:flex}.menu{display:block}.ask{align-items:flex-start;flex-direction:column}}
+    @media(max-width:540px){.wrap{width:min(100% - 30px,1120px)}.hero{padding:60px 0 72px}section{padding:62px 0}.cards,.journey,.contact-grid{grid-template-columns:1fr}.languages{grid-template-columns:repeat(2,1fr)}.ask{padding:28px}.foot{flex-direction:column}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  </style>
+</head>
+<body>
+<header><div class="wrap nav" id="nav">
+  <a class="brand" href="#home">AFRIDI<span>.</span></a>
+  <nav aria-label="Main navigation">
+    <a href="#about">About</a><a href="#journey">Journey</a><a href="#skills">Skills</a><a href="#ask">Ask Afridi</a><a href="#contact">Contact</a>
+  </nav>
+  <button class="menu" id="menu" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+</div></header>
+
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+  <div>
+    <div class="eyebrow">Personal Website · Moscow, Russia</div>
+    <h1>Afridi Hasan <span>Alim</span></h1>
+    <p class="tagline">Building Connections, Inspiring People &amp; Creating Opportunities.</p>
+    <p>Account Manager at Yandex, Software Engineering student at HSE University, and a lifelong learner interested in business, technology, and helping people explore new opportunities.</p>
+    <div class="actions"><a class="btn btn-gold" href="#about">Discover My Story</a><a class="btn btn-outline" href="#contact">Connect With Me</a></div>
+  </div>
+  <div class="portrait-shell"><img class="portrait" src="assets/afridi-profile.jpg" alt="Portrait of Afridi Hasan Alim"></div>
+</div></section>
+
+<section id="about"><div class="wrap">
+  <div class="section-head"><div class="kicker">A little about me</div><h2>Purpose, People &amp; Progress</h2><p class="lead">A professional journey shaped by learning, cross-cultural experiences, and a belief in meaningful human connections.</p></div>
+  <div class="about-grid">
+    <div><p>I am Afridi Hasan Alim, currently based in Moscow, Russia. My interests bring together business, technology, communication, and personal development. I work as an Account Manager at Yandex while continuing my studies in Software Engineering at HSE University.</p>
+    <p>Having studied Computer Science at F.K. Polytechnic Institute in Bangladesh and continued my journey in Russia, I value adaptability, curiosity, and learning from people with different backgrounds.</p>
+    <p>I enjoy sharing useful information and helping others think through questions related to life, career development, and international opportunities. I believe guidance should be responsible, practical, and based on reliable information.</p></div>
+    <div class="quote">“I believe true success is not measured only by what we achieve for ourselves, but also by the positive difference we make in the lives of others.”</div>
+  </div>
+</div></section>
+
+<section class="dark-section" id="journey"><div class="wrap">
+  <div class="section-head"><div class="kicker">My journey</div><h2>From Bangladesh to Moscow</h2><p class="lead">A continuing story of education, professional growth, and discovering new possibilities.</p></div>
+  <div class="journey">
+    <article class="card"><div class="icon">01</div><h3>Education in Bangladesh</h3><p>Completed a Diploma in Computer Science at F.K. Polytechnic Institute, building a foundation in computing and technology.</p></article>
+    <article class="card"><div class="icon">02</div><h3>Continuing in Russia</h3><p>Currently studying Software Engineering at HSE University in Moscow, expanding my knowledge and technical perspective.</p></article>
+    <article class="card"><div class="icon">03</div><h3>Professional Experience</h3><p>Working as an Account Manager at Yandex, developing professional communication and account-management experience.</p></article>
+    <article class="card"><div class="icon">04</div><h3>Looking Ahead</h3><p>Working toward a future as a successful entrepreneur while staying committed to integrity, continuous learning, and helping others.</p></article>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <div class="section-head"><div class="kicker">What I bring</div><h2>Skills &amp; Interests</h2><p class="lead">A combination of digital skills, communication, business interests, and practical knowledge.</p></div>
+  <div class="skills">
+    <span class="pill">MS Word</span><span class="pill">Microsoft Excel</span><span class="pill">English Communication</span><span class="pill">Russian Language</span><span class="pill">Account Management</span><span class="pill">Business Communication</span><span class="pill">AI &amp; Internet</span><span class="pill">Technology</span><span class="pill">International Networking</span><span class="pill">Garment Industry Knowledge</span><span class="pill">Career &amp; Mobility Information</span>
+  </div>
+  <div class="section-head" style="margin:42px 0 20px"><div class="kicker">Communication</div><h2 style="font-size:2rem">Languages</h2></div>
+  <div class="languages"><div class="language">Bengali</div><div class="language">English</div><div class="language">Russian</div><div class="language">Hindi</div><div class="language">Urdu</div></div>
+</div></section>
+
+<section class="dark-section" id="ask"><div class="wrap">
+  <div class="ask"><div><div class="eyebrow">Knowledge sharing</div><h2>Ask Afridi</h2><p>Have a question about personal growth, career direction, international study, or employment opportunities? You are welcome to get in touch. I aim to share helpful perspectives and point people toward reliable information.</p></div><a class="btn btn-gold" href="mailto:Afridihasanalim0@gmail.com?subject=Hello%20Afridi">Email Your Question</a></div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="section-head"><div class="kicker">Let's connect</div><h2>Contact &amp; Social Profiles</h2><p class="lead">For professional connections, questions, and collaboration inquiries.</p></div>
+  <div class="contact-grid">
+    <a class="contact-link" href="mailto:Afridihasanalim0@gmail.com"><div><strong>Email</strong><br><span>Afridihasanalim0@gmail.com</span></div><b>↗</b></a>
+    <a class="contact-link" href="https://www.facebook.com/share/1CtFFhjigz/" target="_blank" rel="noopener noreferrer"><div><strong>Facebook</strong><br><span>Afridi Hasan Alim</span></div><b>↗</b></a>
+    <a class="contact-link" href="https://www.instagram.com/afridihasanalim/" target="_blank" rel="noopener noreferrer"><div><strong>Instagram</strong><br><span>@afridihasanalim</span></div><b>↗</b></a>
+    <div class="contact-link"><div><strong>LinkedIn</strong><br><span>Search: Afridi Hasan Alim</span></div><b>in</b></div>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Afridi Hasan Alim. All rights reserved.</span><span>Built with purpose · Moscow, Russia</span></div></footer>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const nav = document.getElementById('nav'), menu = document.getElementById('menu');
+  menu.addEventListener('click', () => { const open = nav.classList.toggle('open'); menu.setAttribute('aria-expanded', String(open)); });
+  document.querySelectorAll('nav a').forEach(a => a.addEventListener('click', () => {nav.classList.remove('open');menu.setAttribute('aria-expanded','false');}));
+</script>
+</body>
+</html>
